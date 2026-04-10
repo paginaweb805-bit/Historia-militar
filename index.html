@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Campañas Militares de Rusia</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- INICIO -->
+<div id="pantalla-inicio" class="pantalla">
+  <div class="panel medieval">
+
+    <h1>⚔️ Campañas Militares de Rusia</h1>
+
+    <h3>Elige tu avatar</h3>
+    <div class="avatares">
+      <img src="https://i.imgur.com/1X6qQ6K.png">
+      <img src="https://i.imgur.com/Z6X6KQp.png">
+      <img src="https://i.imgur.com/V4RclNb.png">
+    </div>
+
+    <p>o sube tu imagen:</p>
+    <input type="file" id="fotoPerfil">
+
+    <input type="text" id="nombre" placeholder="Comandante">
+    <input type="text" id="apodo" placeholder="Alias">
+
+    <button id="btnEntrar" class="boton-medieval">Iniciar Campaña</button>
+
+  </div>
+</div>
+
+<!-- PRINCIPAL -->
+<div id="pagina-principal" class="hidden">
+
+<header class="hud">
+  <span id="mostrarNombre"></span>
+  <button id="musicaBtn">🎺</button>
+</header>
+
+<section class="perfil-usuario panel">
+  <img id="previewFoto">
+</section>
+
+<section class="narrador panel">
+  <div class="avatar">🧔</div>
+  <p id="dialogo"></p>
+</section>
+
+<section class="historia panel">
+  <button onclick="eventoHistoria(0)" class="boton-medieval">1812</button>
+  <button onclick="eventoHistoria(1)" class="boton-medieval">Stalingrado</button>
+  <button onclick="eventoHistoria(2)" class="boton-medieval">Suvórov</button>
+</section>
+
+<section class="mapa panel">
+  <img id="imagenMapa">
+</section>
+
+<section class="quiz panel">
+  <p>¿Quién defendió Stalingrado?</p>
+  <button onclick="quiz('mal')" class="boton-medieval">Napoleón</button>
+  <button onclick="quiz('bien')" class="boton-medieval">Zhukov</button>
+  <p id="resultado"></p>
+</section>
+
+<section class="musica-panel panel">
+  <h3>🎵 Música de campaña</h3>
+  <button onclick="cambiarCancion(0)" class="boton-medieval">Katyusha</button>
+  <button onclick="cambiarCancion(1)" class="boton-medieval">Marcha</button>
+  <button onclick="cambiarCancion(2)" class="boton-medieval">Himno</button>
+</section>
+
+</div>
+
+<!-- AUDIO -->
+<audio id="musica" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
